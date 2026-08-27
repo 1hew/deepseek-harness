@@ -1,3 +1,4 @@
+/** Keys shared by the workspace-environment locale dictionaries. */
 export type WorkspaceEnvironmentLocaleKey =
   | 'button'
   | 'title'
@@ -31,6 +32,7 @@ export type WorkspaceEnvironmentLocaleKey =
   | 'none'
   | 'viewAll'
 
+/** Simplified Chinese labels for the workspace-environment panel. */
 export const zh: Record<WorkspaceEnvironmentLocaleKey, string> = {
   button: '环境信息',
   title: '环境信息',
@@ -65,6 +67,7 @@ export const zh: Record<WorkspaceEnvironmentLocaleKey, string> = {
   viewAll: '查看全部变更',
 }
 
+/** English labels for the workspace-environment panel. */
 export const en: Record<WorkspaceEnvironmentLocaleKey, string> = {
   button: 'Environment info',
   title: 'Environment info',
